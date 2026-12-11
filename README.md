@@ -24,6 +24,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
@@ -80,5 +81,6 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0190-reverse-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
