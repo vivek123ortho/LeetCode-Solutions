@@ -69,4 +69,12 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
