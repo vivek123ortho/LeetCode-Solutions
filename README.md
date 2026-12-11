@@ -9,11 +9,13 @@ My LeetCode DSA solutions in Java
 | [0001-two-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0015-3sum) |
+| [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -39,6 +41,7 @@ My LeetCode DSA solutions in Java
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
