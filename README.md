@@ -36,6 +36,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
