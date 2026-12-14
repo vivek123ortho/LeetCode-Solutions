@@ -14,6 +14,7 @@ My LeetCode DSA solutions in Java
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
@@ -32,6 +33,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
@@ -70,6 +72,7 @@ My LeetCode DSA solutions in Java
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
