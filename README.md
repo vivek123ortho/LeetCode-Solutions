@@ -45,6 +45,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0125-valid-palindrome](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -72,6 +73,7 @@ My LeetCode DSA solutions in Java
 | [0042-trapping-rain-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
