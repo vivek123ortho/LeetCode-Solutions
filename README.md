@@ -20,6 +20,7 @@ My LeetCode DSA solutions in Java
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -91,6 +92,7 @@ My LeetCode DSA solutions in Java
 | [0042-trapping-rain-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Manacher
 |  |
 | ------- |
@@ -114,6 +116,7 @@ My LeetCode DSA solutions in Java
 | [0053-maximum-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+| [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -149,4 +152,12 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
