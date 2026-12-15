@@ -14,6 +14,7 @@ My LeetCode DSA solutions in Java
 | [0053-maximum-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
@@ -89,6 +90,7 @@ My LeetCode DSA solutions in Java
 | [0005-longest-palindromic-substring](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 ## Manacher
 |  |
 | ------- |
