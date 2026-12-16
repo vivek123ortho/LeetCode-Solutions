@@ -20,6 +20,7 @@ My LeetCode DSA solutions in Java
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -29,6 +30,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0001-two-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0560-subarray-sum-equals-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
@@ -166,4 +168,8 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
