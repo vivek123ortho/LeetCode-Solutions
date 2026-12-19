@@ -37,6 +37,7 @@ My LeetCode DSA solutions in Java
 | [0001-two-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -63,6 +64,7 @@ My LeetCode DSA solutions in Java
 | [0005-longest-palindromic-substring](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -82,6 +84,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0713-subarray-product-less-than-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -103,6 +106,7 @@ My LeetCode DSA solutions in Java
 | [0283-move-zeroes](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
