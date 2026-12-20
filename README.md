@@ -52,6 +52,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0069-sqrtx](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
@@ -161,6 +162,7 @@ My LeetCode DSA solutions in Java
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
@@ -206,4 +208,8 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
