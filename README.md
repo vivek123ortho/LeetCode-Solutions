@@ -10,6 +10,7 @@ My LeetCode DSA solutions in Java
 | [0011-container-with-most-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0018-4sum) |
+| [0035-search-insert-position](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
@@ -162,6 +163,7 @@ My LeetCode DSA solutions in Java
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
