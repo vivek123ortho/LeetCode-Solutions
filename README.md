@@ -65,6 +65,7 @@ My LeetCode DSA solutions in Java
 | [0189-rotate-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -84,6 +85,7 @@ My LeetCode DSA solutions in Java
 | [1844-replace-all-digits-with-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -95,6 +97,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
