@@ -37,6 +37,7 @@ My LeetCode DSA solutions in Java
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -49,6 +50,7 @@ My LeetCode DSA solutions in Java
 | [0567-permutation-in-string](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
@@ -80,6 +82,7 @@ My LeetCode DSA solutions in Java
 | [0647-palindromic-substrings](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
@@ -225,6 +228,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Newton's Method
 |  |
 | ------- |
