@@ -236,4 +236,8 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
