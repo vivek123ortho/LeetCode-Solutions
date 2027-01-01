@@ -41,6 +41,7 @@ My LeetCode DSA solutions in Java
 | [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3842-toggle-light-bulbs](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ My LeetCode DSA solutions in Java
 | [2053-kth-distinct-string-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3842-toggle-light-bulbs](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -99,6 +101,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
@@ -157,6 +160,7 @@ My LeetCode DSA solutions in Java
 | [0075-sort-colors](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/vivek123ortho/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
